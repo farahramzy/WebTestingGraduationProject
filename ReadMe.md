@@ -17,4 +17,6 @@ This project automates the testing of the [SauceDemo](https://www.saucedemo.com/
 - **IntelliJ IDEA** (IDE)
 
 ---
+## 🛠 Demo for the Web graduation project test run
 
+https://drive.google.com/file/d/1rgEAQuCbJ5nK6nhF5GguoVFoM75ZXLyc/view?usp=sharing
